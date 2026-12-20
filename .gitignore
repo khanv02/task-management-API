@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+prisma/*.db
+prisma/*.db-journal
+*.db
+*.db-journal
+.postman/
+postman/globals/
